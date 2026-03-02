@@ -1,0 +1,18 @@
+fastapi==0.95.0
+uvicorn==0.21.1
+python-multipart==0.0.6
+# Use the same numpy / TF versions as root requirements (compatible with Python 3.11)
+numpy==1.26.4
+scipy==1.11.4
+tensorflow==2.16.2
+# Onnxruntime build that supports cp311 wheels
+onnxruntime==1.17.3
+opencv-python==4.9.0.80
+supabase==1.0.3
+python-jose==3.3.0
+passlib==1.7.4
+# Needed because api_server.py uses Flask as an alternative server
+flask==2.3.3
+flask-cors==4.0.0
+# dev / testing
+pytest==7.4.0

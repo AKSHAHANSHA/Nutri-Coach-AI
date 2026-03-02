@@ -1,0 +1,38 @@
+notepad .gitignore
+```
+Paste this inside and **Save**:
+```
+# Virtual Environments
+.venv/
+venv/
+env/
+smart_loan_env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules
+node_modules/
+web/node_modules/
+mobile/node_modules/
+
+# Large dataset folders
+data/
+
+# Trained model files (too large)
+models/*.h5
+models/gan_images/
+
+# Environment/secret files
+.env
+.env.local
+backend/.env
+
+# OS files
+.DS_Store
+
+# Logs & uploads
+logs/
+uploads/
